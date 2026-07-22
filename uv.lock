@@ -1167,7 +1167,7 @@ requires-dist = [
     { name = "jupyter", specifier = ">=1.1.1" },
     { name = "jupyterlab", specifier = ">=4.6.1" },
     { name = "numpy", specifier = ">=2.5.1" },
-    { name = "osipy", specifier = ">=0.1.4" },
+    { name = "osipy" },
     { name = "pandas", specifier = ">=3.0.3" },
     { name = "scipy", specifier = ">=1.18.0" },
 ]

@@ -9,7 +9,7 @@ dependencies = [
     "jupyter>=1.1.1",
     "jupyterlab>=4.6.1",
     "numpy>=2.5.1",
-    "osipy>=0.1.4",
+    "osipy",
     "pandas>=3.0.3",
     "scipy>=1.18.0",
 ]
